@@ -1,0 +1,48 @@
+# Default trace configuration for Playwright tests
+#
+# These values are used by the config generator and analysis scripts.
+# Override them per-project by passing CLI arguments or environment variables.
+
+trace:
+  # Trace collection mode
+  # Options: off, on, retain-on-failure, on-first-retry, on-all-retries
+  mode: "on-first-retry"
+
+  # Include DOM snapshots at each action
+  snapshots: true
+
+  # Include screenshots at each action
+  screenshots: true
+
+  # Include test source code in the trace
+  sources: true
+
+  # Include test attachments
+  attachments: true
+
+test:
+  # Number of retries (needed for on-first-retry mode)
+  retries: 1
+
+  # Default timeout per test in milliseconds
+  timeout: 30000
+
+  # Browser to use
+  browser: "chromium"
+
+viewer:
+  # Host for the trace viewer server
+  host: "localhost"
+
+  # Port for the trace viewer server (0 = auto-assign)
+  port: 0
+
+analysis:
+  # Output format for trace analysis reports
+  output_format: "text"  # text, json
+
+  # Include network request details in reports
+  include_network: true
+
+  # Include console messages in reports
+  include_console: true

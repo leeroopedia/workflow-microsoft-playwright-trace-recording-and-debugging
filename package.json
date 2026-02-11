@@ -1,0 +1,23 @@
+{
+  "name": "workflow-microsoft-playwright-trace-recording-and-debugging",
+  "version": "1.0.0",
+  "description": "Demonstrates Playwright trace recording, viewing, and programmatic analysis for test debugging",
+  "scripts": {
+    "test": "playwright test --config examples/basic-trace/playwright.config.ts",
+    "test:trace": "playwright test --config examples/basic-trace/playwright.config.ts --trace on",
+    "test:advanced": "playwright test --config examples/advanced-trace/playwright.config.ts --trace on",
+    "show-report": "playwright show-report",
+    "analyze": "python scripts/analyze_trace.py"
+  },
+  "keywords": [
+    "playwright",
+    "trace",
+    "debugging",
+    "testing",
+    "trace-viewer"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
